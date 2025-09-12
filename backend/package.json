@@ -22,7 +22,7 @@
     "@simplewebauthn/server": "^7.0.0",
     "@types/express": "^5.0.0",
     "@types/node": "^22.7.8",
-    "ai": "^4.2.10",
+    "ai": "^5.0.43",
     "bcrypt": "^5.1.1",
     "bcryptjs": "^2.4.3",
     "class-variance-authority": "^0.7.1",
