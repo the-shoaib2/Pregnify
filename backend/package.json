@@ -35,7 +35,7 @@
     "dotenv": "^16.4.7",
     "env": "^0.0.2",
     "exceljs": "^4.4.0",
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "express-async-handler": "^1.2.0",
     "express-cache-response": "^1.0.2",
     "express-load": "^1.1.16",
